@@ -398,3 +398,11 @@ async def secure_coding_analysis(
             )
 
     return result
+
+
+def main() -> None:
+    mcp.run()
+
+
+if __name__ == "__main__":
+    main()
